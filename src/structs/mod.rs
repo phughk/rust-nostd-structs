@@ -12,9 +12,11 @@ pub mod algebra;
 pub mod game;
 pub mod geom;
 pub mod lru_map;
+pub mod stack;
 pub mod trig;
 
 pub use lru_map::LruMap;
+pub use stack::Stack;
 
 use core::ops::Add;
 
