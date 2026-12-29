@@ -12,9 +12,11 @@ pub mod algebra;
 pub mod game;
 pub mod geom;
 pub mod lru_map;
+pub mod ring_buffer;
 pub mod trig;
 
 pub use lru_map::LruMap;
+pub use ring_buffer::RingBuffer;
 
 use core::ops::Add;
 
